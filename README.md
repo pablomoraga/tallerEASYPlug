@@ -17,4 +17,4 @@ Taller (eXeLearning) para trabajar con **EASY Plug** de Keyestudio, un sistema *
 - Miscelánea
 
 ## Licencia
-© Juan Pablo Moraga Romero. Obra publicada con licencia [Creative Commons Reconocimiento-CompartirIgual 4.0 (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
+© Juan Pablo Moraga Romero. Obra publicada con licencia [Creative Commons Reconocimiento-NoComercial-SinObraDerivada 4.0 (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es).
